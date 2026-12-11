@@ -1,4 +1,7 @@
 # Changelog
+## <cg>v1.13.0</c> (2026-12-11)
+* <cg>Added</c> <cj>arrow key fix</c> for <co>Gauntlet List</c> and <co>Level Stats Info Popup</c>
+
 ## <cg>v1.12.0</c> (2026-11-28)
 * <cg>Added</c> <cj>GD 2.2091</c> support
 * <cr>Removed</c> bugs <cg>fixed by RobTop</c>
