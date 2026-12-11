@@ -66,25 +66,25 @@ class $modify(LevelStatsInfoPopup) {
         this->addOnEnterCallback([this] {
             m_fields->m_leftListener = KeyboardInputEvent(enumKeyCodes::KEY_Left).listen([this](KeyboardInputData& data) {
                 if(data.action == KeyboardInputData::Action::Press || data.action == KeyboardInputData::Action::Repeat) {
-                    if(m_prevButton->isVisible()) LevelStatsInfoPopup::onPrevPage(m_prevButton);
+                    if(m_prevButton->isVisible() && m_mainLayer->numberOfRunningActions() == 0) LevelStatsInfoPopup::onPrevPage(m_prevButton);
                 }
             });
 
             m_fields->m_leftGamepadListener = KeyboardInputEvent(enumKeyCodes::CONTROLLER_Left).listen([this](KeyboardInputData& data) {
                 if(data.action == KeyboardInputData::Action::Press || data.action == KeyboardInputData::Action::Repeat) {
-                    if(m_prevButton->isVisible()) LevelStatsInfoPopup::onPrevPage(m_prevButton);
+                    if(m_prevButton->isVisible() && m_mainLayer->numberOfRunningActions() == 0) LevelStatsInfoPopup::onPrevPage(m_prevButton);
                 }
             });
 
             m_fields->m_rightListener = KeyboardInputEvent(enumKeyCodes::KEY_Right).listen([this](KeyboardInputData& data) {
                 if(data.action == KeyboardInputData::Action::Press || data.action == KeyboardInputData::Action::Repeat) {
-                    if(m_nextButton->isVisible()) LevelStatsInfoPopup::onNextPage(m_nextButton);
+                    if(m_nextButton->isVisible() && m_mainLayer->numberOfRunningActions() == 0) LevelStatsInfoPopup::onNextPage(m_nextButton);
                 }
             });
 
             m_fields->m_rightGamepadListener = KeyboardInputEvent(enumKeyCodes::CONTROLLER_Right).listen([this](KeyboardInputData& data) {
                 if(data.action == KeyboardInputData::Action::Press || data.action == KeyboardInputData::Action::Repeat) {
-                    if(m_nextButton->isVisible()) LevelStatsInfoPopup::onNextPage(m_nextButton);
+                    if(m_nextButton->isVisible() && m_mainLayer->numberOfRunningActions() == 0) LevelStatsInfoPopup::onNextPage(m_nextButton);
                 }
             });
         });
