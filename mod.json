@@ -57,6 +57,12 @@
             "type": "bool",
             "default": true
         },
+        "ship-streak-fps-fix": {
+            "name": "Fix Ship Fire trail FPS desync",
+            "description": "Fixes Ship Fire trail lagging 1 frame behind the ship at lower FPS, prevents vertex buffer saturation at high FPS, and fixes UV cutoff at low point counts.",
+            "type": "bool",
+            "default": true
+        },
         "other-title": {
             "name": "Other",
             "type": "title"
