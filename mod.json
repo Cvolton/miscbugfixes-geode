@@ -57,9 +57,29 @@
             "type": "bool",
             "default": true
         },
+        "ship-streak-fps-fix": {
+            "name": "Fix Ship Fire trail FPS desync",
+            "type": "bool",
+            "default": true
+        },
+        "ghost-trail-orientation-fix": {
+            "name": "Fix Ghost Trail orientation",
+            "type": "bool",
+            "default": true
+        },
+        "spider-dash-orientation-fix": {
+            "name": "Fix Spider dash trail orientation",
+            "type": "bool",
+            "default": true
+        },
         "other-title": {
             "name": "Other",
             "type": "title"
+        },
+        "stats-layer-bg-fix": {
+            "name": "Fix Stats list background color",
+            "type": "bool",
+            "default": true
         },
         "skip-ccleaner": {
             "name": "Skip File Cleanup",
