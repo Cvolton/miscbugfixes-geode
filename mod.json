@@ -57,6 +57,11 @@
             "type": "bool",
             "default": true
         },
+        "ship-streak-reverse-fix": {
+            "name": "Fix Ship Fire trail position when going left",
+            "type": "bool",
+            "default": true
+        },
         "other-title": {
             "name": "Other",
             "type": "title"
